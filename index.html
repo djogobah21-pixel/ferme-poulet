@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SAFRI GROUP — Commande d'Œufs & Poulets</title>
+  <title>SARFY GROUP FARM — Commande d'Œufs & Poulets</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Bibliothèque jsPDF pour la génération directe du reçu PDF -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -67,16 +67,47 @@
 </head>
 <body class="min-h-screen antialiased selection:bg-amber-200 selection:text-emerald-950">
 
-  <!-- En-tête officiel SAFRI GROUP -->
+  <!-- En-tête officiel SARFY GROUP FARM -->
   <header class="no-print border-b border-amber-200/80 bg-gradient-to-b from-[#fffdf9] to-[#fbf8f1]">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
       <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-        <div class="flex items-center gap-3.5">
-          <!-- Illustration SVG d'emblème SAFRI GROUP -->
-          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-950 text-amber-300 flex items-center justify-center shadow-md shadow-emerald-950/15 shrink-0 border border-amber-400/30">
-            <svg class="w-8 h-8" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-              <path d="M7 16.5L18 8L29 16.5V28C29 29.1046 28.1046 30 27 30H9C7.89543 30 7 29.1046 7 28V16.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
-              <ellipse cx="18" cy="22" rx="4.2" ry="5.5" fill="#fbbf24" fill-opacity="0.28" stroke="#fcd34d" stroke-width="2" />
+        <div class="flex items-center gap-4">
+          <!-- Logo SVG fidèle SARFY GROUP FARM (Monogramme SG avec poule et œuf) -->
+          <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md shadow-emerald-950/10 shrink-0 border border-amber-300/80">
+            <svg class="w-full h-full" viewBox="0 0 140 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo SARFY GROUP FARM">
+              <defs>
+                <linearGradient id="sarfyGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f3d08a" />
+                  <stop offset="50%" stop-color="#c98e3b" />
+                  <stop offset="100%" stop-color="#8c5a19" />
+                </linearGradient>
+                <linearGradient id="sarfyGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#22573c" />
+                  <stop offset="100%" stop-color="#113322" />
+                </linearGradient>
+                <radialGradient id="sarfyEgg" cx="38%" cy="32%" r="65%">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="55%" stop-color="#f7ebd2" />
+                  <stop offset="100%" stop-color="#dfc18d" />
+                </radialGradient>
+              </defs>
+              <!-- Plumes de queue à gauche du S -->
+              <path d="M24 22C16 33 17 48 25 57C20 47 21 35 27 27Z" fill="url(#sarfyGreen)" />
+              <path d="M18 32C12 43 15 57 24 65C18 55 18 43 22 35Z" fill="url(#sarfyGreen)" />
+              <path d="M15 44C12 55 17 67 27 73C20 65 18 54 20 46Z" fill="url(#sarfyGreen)" />
+              <!-- Crête dorée de la poule -->
+              <path d="M56 14C54 8 60 5 64 9C66 4 73 5 73 10C77 8 81 12 78 17C73 14 63 14 56 14Z" fill="url(#sarfyGold)" />
+              <!-- Tête et cou de la poule intégrés au S -->
+              <path d="M51 39C53 26 59 17 69 17C76 17 81 21 82 26L88 29L81 32C80 39 83 48 81 58L76 51L72 59L68 50L63 57L60 48L54 53L55 43Z" fill="#ffffff" stroke="url(#sarfyGreen)" stroke-width="2.6" stroke-linejoin="round" />
+              <circle cx="74" cy="24.5" r="2" fill="#153c28" />
+              <path d="M77 31C79 31 81 34 79 37C77 39 74 37 75 34Z" fill="url(#sarfyGold)" />
+              <!-- Lettre S vert forêt et or -->
+              <path d="M55 24C40 22 29 30 30 42C31 53 45 57 56 62C66 67 68 77 56 82C44 86 31 82 25 75L23 86C32 91 49 92 61 86C74 79 75 63 61 55C48 48 38 45 38 37C38 30 46 27 54 28Z" fill="url(#sarfyGreen)" stroke="url(#sarfyGold)" stroke-width="2.2" stroke-linejoin="round" />
+              <!-- Lettre G vert forêt et or -->
+              <path d="M119 31C110 22 93 21 82 31C72 41 71 67 82 79C93 91 112 90 122 80V57H102V64H113V75C106 81 94 81 88 73C81 63 81 44 89 36C96 29 108 30 115 37Z" fill="url(#sarfyGreen)" stroke="url(#sarfyGold)" stroke-width="2.2" stroke-linejoin="round" />
+              <!-- Œuf doré/crème logé au centre du G -->
+              <ellipse cx="99" cy="54" rx="11" ry="15" fill="url(#sarfyEgg)" stroke="url(#sarfyGold)" stroke-width="2.2" />
+              <ellipse cx="95" cy="48" rx="2.5" ry="5" transform="rotate(-15 95 48)" fill="#ffffff" opacity="0.85" />
             </svg>
           </div>
           <div>
@@ -85,7 +116,7 @@
               Aviculture &amp; Produits Frais
             </div>
             <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-emerald-950">
-              SAFRI GROUP
+              SARFY GROUP <span class="text-amber-700 font-bold text-lg sm:text-xl">FARM</span>
             </h1>
             <p class="text-sm text-stone-600">
               Œufs frais et poulets fermiers — Commande directe en FCFA
@@ -127,7 +158,7 @@
           <button
             id="scroll-left-btn"
             type="button"
-            aria-label="Défiler les articles vers la gauche"
+            aria-label="Défiler vers la gauche"
             class="w-10 h-10 rounded-xl bg-white hover:bg-amber-50 active:scale-95 text-emerald-950 border border-amber-300/90 shadow-sm flex items-center justify-center transition cursor-pointer"
           >
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
@@ -137,7 +168,7 @@
           <button
             id="scroll-right-btn"
             type="button"
-            aria-label="Défiler les articles vers la droite"
+            aria-label="Défiler vers la droite"
             class="w-10 h-10 rounded-xl bg-white hover:bg-amber-50 active:scale-95 text-emerald-950 border border-amber-300/90 shadow-sm flex items-center justify-center transition cursor-pointer"
           >
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
@@ -147,127 +178,142 @@
         </div>
       </div>
 
-      <!-- Carrousel horizontal fluide avec scroll-snap -->
+      <!-- Conteneur horizontal défilable des articles -->
       <div
         id="articles-grid"
-        class="articles-carousel flex gap-4 overflow-x-auto pb-3 snap-x snap-mandatory scroll-smooth"
+        class="articles-carousel flex items-stretch gap-4 overflow-x-auto pb-4 pt-1 snap-x snap-mandatory scroll-smooth"
       >
-        <!-- Cartes d'articles injectées en JavaScript -->
-      </div>
-
-      <!-- Barre récapitulative du panier -->
-      <div class="rounded-2xl bg-gradient-to-r from-emerald-950 to-emerald-900 text-white p-4 sm:p-5 shadow-md shadow-emerald-950/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border border-amber-400/25">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-300/30 flex items-center justify-center text-amber-300 shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-            </svg>
-          </div>
-          <div>
-            <p class="text-xs text-emerald-200 font-medium">Montant total de la commande</p>
-            <p id="summary-subtitle" class="text-xs text-amber-200/90">Aucun article sélectionné</p>
-          </div>
-        </div>
-        <div id="total-amount" class="text-2xl font-extrabold text-amber-300 tracking-tight">
-          0 FCFA
-        </div>
+        <!-- Cartes d'articles générées dynamiquement en JavaScript -->
       </div>
     </section>
 
-    <!-- Section 2 : Mode de paiement et Contact WhatsApp -->
+    <!-- Section 2 : Mode de paiement et Informations du client -->
     <div class="no-print grid grid-cols-1 lg:grid-cols-12 gap-5">
 
       <!-- Mode de paiement -->
-      <section aria-labelledby="payment-heading" class="lg:col-span-7 rounded-2xl bg-white border border-amber-200/90 p-5 shadow-sm space-y-3.5">
-        <div class="flex items-center justify-between">
-          <h2 id="payment-heading" class="text-base sm:text-lg font-bold text-emerald-950">
-            2. Mode de paiement
-          </h2>
-          <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900">
-            FCFA
-          </span>
-        </div>
-
-        <div class="space-y-2.5" id="payment-options">
-          <!-- Wave -->
-          <label class="group flex items-center justify-between gap-3 p-3.5 rounded-xl border border-stone-200 bg-[#fffdf9] hover:border-emerald-600/60 has-[:checked]:border-emerald-700 has-[:checked]:bg-emerald-50/70 has-[:checked]:ring-2 has-[:checked]:ring-emerald-700/15 cursor-pointer transition">
-            <div class="flex items-center gap-3">
-              <input type="radio" name="payment" value="Wave" checked class="w-4 h-4 accent-emerald-700" />
-              <div>
-                <div class="flex items-center gap-2">
-                  <span class="text-sm font-bold text-stone-900">Wave</span>
-                  <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-sky-100 text-sky-900">Rapide</span>
-                </div>
-                <p class="text-xs text-stone-500">Transfert mobile instantané sans frais</p>
-              </div>
-            </div>
-            <span class="w-9 h-8 rounded-lg bg-sky-500/15 text-sky-800 font-extrabold text-xs flex items-center justify-center border border-sky-500/25">
-              W
-            </span>
-          </label>
-
-          <!-- Mobile Money -->
-          <label class="group flex items-center justify-between gap-3 p-3.5 rounded-xl border border-stone-200 bg-[#fffdf9] hover:border-emerald-600/60 has-[:checked]:border-emerald-700 has-[:checked]:bg-emerald-50/70 has-[:checked]:ring-2 has-[:checked]:ring-emerald-700/15 cursor-pointer transition">
-            <div class="flex items-center gap-3">
-              <input type="radio" name="payment" value="Mobile Money" class="w-4 h-4 accent-emerald-700" />
-              <div>
-                <span class="text-sm font-bold text-stone-900 block">Mobile Money</span>
-                <p class="text-xs text-stone-500">Orange Money / MTN MoMo / Moov Money</p>
-              </div>
-            </div>
-            <span class="w-11 h-8 rounded-lg bg-amber-500/15 text-amber-900 font-extrabold text-xs flex items-center justify-center border border-amber-500/25">
-              MoMo
-            </span>
-          </label>
-
-          <!-- Espèces à la livraison -->
-          <label class="group flex items-center justify-between gap-3 p-3.5 rounded-xl border border-stone-200 bg-[#fffdf9] hover:border-emerald-600/60 has-[:checked]:border-emerald-700 has-[:checked]:bg-emerald-50/70 has-[:checked]:ring-2 has-[:checked]:ring-emerald-700/15 cursor-pointer transition">
-            <div class="flex items-center gap-3">
-              <input type="radio" name="payment" value="Espèces à la livraison" class="w-4 h-4 accent-emerald-700" />
-              <div>
-                <span class="text-sm font-bold text-stone-900 block">Espèces à la livraison</span>
-                <p class="text-xs text-stone-500">Règlement en liquide à la réception de la commande</p>
-              </div>
-            </div>
-            <span class="w-11 h-8 rounded-lg bg-emerald-700/10 text-emerald-900 font-extrabold text-xs flex items-center justify-center border border-emerald-700/20">
-              Cash
-            </span>
-          </label>
-        </div>
-      </section>
-
-      <!-- Contact WhatsApp -->
-      <section aria-labelledby="whatsapp-heading" class="lg:col-span-5 rounded-2xl bg-white border border-amber-200/90 p-5 shadow-sm flex flex-col justify-between space-y-4">
-        <div class="space-y-3">
+      <section aria-labelledby="payment-heading" class="lg:col-span-5 rounded-2xl bg-white border border-amber-200/90 p-5 shadow-sm flex flex-col justify-between space-y-3.5">
+        <div class="space-y-3.5">
           <div class="flex items-center justify-between">
-            <h2 id="whatsapp-heading" class="text-base sm:text-lg font-bold text-emerald-950">
-              3. Contact WhatsApp
+            <h2 id="payment-heading" class="text-base sm:text-lg font-bold text-emerald-950">
+              2. Mode de paiement
             </h2>
-            <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900">
-              Requis
+            <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900">
+              FCFA
             </span>
           </div>
-          <p class="text-xs text-stone-600 leading-relaxed">
-            Indiquez votre numéro WhatsApp pour l'édition du reçu officiel SAFRI GROUP et le suivi de livraison.
-          </p>
 
-          <div>
-            <label for="whatsapp-input" class="block text-xs font-bold text-stone-800 mb-1.5">
-              Numéro WhatsApp
+          <div class="space-y-2.5" id="payment-options">
+            <!-- Wave -->
+            <label class="group flex items-center justify-between gap-3 p-3.5 rounded-xl border border-stone-200 bg-[#fffdf9] hover:border-emerald-600/60 has-[:checked]:border-emerald-700 has-[:checked]:bg-emerald-50/70 has-[:checked]:ring-2 has-[:checked]:ring-emerald-700/15 cursor-pointer transition">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="payment" value="Wave" checked class="w-4 h-4 accent-emerald-700" />
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-sm font-bold text-stone-900">Wave</span>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-sky-100 text-sky-900">Rapide</span>
+                  </div>
+                  <p class="text-xs text-stone-500">Transfert mobile instantané sans frais</p>
+                </div>
+              </div>
+              <span class="w-9 h-8 rounded-lg bg-sky-500/15 text-sky-800 font-extrabold text-xs flex items-center justify-center border border-sky-500/25">
+                W
+              </span>
             </label>
-            <input
-              id="whatsapp-input"
-              type="tel"
-              inputmode="tel"
-              autocomplete="tel"
-              placeholder="Ex. +225 07 00 00 00 00"
-              class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-[#fffdf9] text-sm font-medium text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 transition"
-            />
+
+            <!-- Mobile Money -->
+            <label class="group flex items-center justify-between gap-3 p-3.5 rounded-xl border border-stone-200 bg-[#fffdf9] hover:border-emerald-600/60 has-[:checked]:border-emerald-700 has-[:checked]:bg-emerald-50/70 has-[:checked]:ring-2 has-[:checked]:ring-emerald-700/15 cursor-pointer transition">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="payment" value="Mobile Money" class="w-4 h-4 accent-emerald-700" />
+                <div>
+                  <span class="text-sm font-bold text-stone-900 block">Mobile Money</span>
+                  <p class="text-xs text-stone-500">Orange Money / MTN MoMo / Moov Money</p>
+                </div>
+              </div>
+              <span class="w-11 h-8 rounded-lg bg-amber-500/15 text-amber-900 font-extrabold text-xs flex items-center justify-center border border-amber-500/25">
+                MoMo
+              </span>
+            </label>
+
+            <!-- Espèces à la livraison -->
+            <label class="group flex items-center justify-between gap-3 p-3.5 rounded-xl border border-stone-200 bg-[#fffdf9] hover:border-emerald-600/60 has-[:checked]:border-emerald-700 has-[:checked]:bg-emerald-50/70 has-[:checked]:ring-2 has-[:checked]:ring-emerald-700/15 cursor-pointer transition">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="payment" value="Espèces à la livraison" class="w-4 h-4 accent-emerald-700" />
+                <div>
+                  <span class="text-sm font-bold text-stone-900 block">Espèces à la livraison</span>
+                  <p class="text-xs text-stone-500">Règlement en liquide à la réception de la commande</p>
+                </div>
+              </div>
+              <span class="w-11 h-8 rounded-lg bg-emerald-700/10 text-emerald-900 font-extrabold text-xs flex items-center justify-center border border-emerald-700/20">
+                Cash
+              </span>
+            </label>
           </div>
         </div>
 
         <div class="rounded-xl bg-amber-50/90 border border-amber-200/80 p-3 text-xs text-amber-950/85">
-          Après validation, vous pourrez télécharger votre reçu au format <strong>PDF</strong> ou l'envoyer directement sur <strong>WhatsApp</strong>.
+          Après validation, vous pourrez télécharger votre facture au format <strong>PDF</strong> ou l'envoyer directement sur <strong>WhatsApp</strong>.
+        </div>
+      </section>
+
+      <!-- Coordonnées du client -->
+      <section aria-labelledby="whatsapp-heading" class="lg:col-span-7 rounded-2xl bg-white border border-amber-200/90 p-5 shadow-sm flex flex-col justify-between space-y-4">
+        <div class="space-y-3.5">
+          <div class="flex items-center justify-between">
+            <h2 id="whatsapp-heading" class="text-base sm:text-lg font-bold text-emerald-950">
+              3. Coordonnées du client
+            </h2>
+            <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900">
+              Facturation
+            </span>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Renseignez vos informations pour l'édition de la facture officielle <strong>SARFY GROUP FARM</strong> et la livraison.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <!-- Nom complet -->
+            <div>
+              <label for="client-name-input" class="block text-xs font-bold text-stone-800 mb-1.5">
+                Nom complet <span class="text-red-600">*</span>
+              </label>
+              <input
+                id="client-name-input"
+                type="text"
+                autocomplete="name"
+                placeholder="Ex. Kouassi Jean-Marc"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 bg-[#fffdf9] text-sm font-medium text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 transition"
+              />
+            </div>
+
+            <!-- Contact WhatsApp -->
+            <div>
+              <label for="whatsapp-input" class="block text-xs font-bold text-stone-800 mb-1.5">
+                Contact WhatsApp <span class="text-red-600">*</span>
+              </label>
+              <input
+                id="whatsapp-input"
+                type="tel"
+                inputmode="tel"
+                autocomplete="tel"
+                placeholder="Ex. +225 07 00 00 00 00"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 bg-[#fffdf9] text-sm font-medium text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 transition"
+              />
+            </div>
+
+            <!-- Adresse de livraison -->
+            <div class="sm:col-span-2">
+              <label for="client-address-input" class="block text-xs font-bold text-stone-800 mb-1.5">
+                Adresse de livraison <span class="text-red-600">*</span>
+              </label>
+              <input
+                id="client-address-input"
+                type="text"
+                autocomplete="street-address"
+                placeholder="Ex. Cocody Angré, 8e Tranche"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 bg-[#fffdf9] text-sm font-medium text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15 transition"
+              />
+            </div>
+          </div>
         </div>
       </section>
     </div>
@@ -276,68 +322,125 @@
     <div
       id="error-box"
       role="alert"
-      class="no-print hidden rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-sm font-semibold text-red-800 flex items-center gap-2.5"
+      class="no-print hidden rounded-2xl bg-red-50 border border-red-200 px-4 py-3.5 text-sm font-semibold text-red-800 flex items-center gap-3 shadow-sm"
     >
-      <svg class="w-5 h-5 text-red-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <circle cx="12" cy="12" r="10" />
-        <line x1="12" y1="8" x2="12" y2="12" />
-        <line x1="12" y1="16" x2="12.01" y2="16" />
+      <svg class="w-5 h-5 text-red-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
       </svg>
       <span id="error-text"></span>
     </div>
 
-    <!-- Bouton de validation -->
-    <div class="no-print">
+    <!-- Barre d'action principale : Valider la commande et générer la facture -->
+    <div class="no-print flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 rounded-2xl bg-gradient-to-r from-emerald-950 to-emerald-900 text-white p-5 shadow-lg shadow-emerald-950/15 border border-amber-400/30">
+      <div>
+        <span class="block text-xs font-semibold uppercase tracking-wider text-amber-300">Prêt à commander ?</span>
+        <p class="text-sm text-emerald-100 mt-0.5">
+          Générez votre facture officielle <strong class="text-white">SARFY GROUP FARM</strong> en un clic.
+        </p>
+      </div>
       <button
         id="validate-btn"
         type="button"
-        class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-800 via-emerald-700 to-emerald-800 hover:from-emerald-900 hover:to-emerald-900 active:scale-[0.995] text-white font-extrabold text-base shadow-lg shadow-emerald-950/20 border border-amber-300/30 flex items-center justify-center gap-2.5 transition cursor-pointer"
+        class="px-6 py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 active:scale-[0.99] text-emerald-950 font-extrabold text-sm sm:text-base shadow-md transition cursor-pointer shrink-0 flex items-center justify-center gap-2"
       >
-        <span>Valider la commande et générer le reçu</span>
-        <svg class="w-5 h-5 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        <span>Valider la commande &amp; Voir la facture</span>
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
         </svg>
       </button>
     </div>
 
-    <!-- Reçu officiel SAFRI GROUP -->
+    <!-- Facture / Reçu officiel SARFY GROUP FARM -->
     <section
       id="receipt-section"
       aria-labelledby="receipt-title"
       class="hidden rounded-2xl bg-white border-2 border-amber-300/90 shadow-xl shadow-stone-900/10 overflow-hidden"
     >
-      <!-- Bandeau supérieur du reçu SAFRI GROUP -->
-      <div class="bg-gradient-to-r from-emerald-950 to-emerald-900 text-white px-5 sm:px-7 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-        <div>
-          <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-amber-300 mb-1">
-            SAFRI GROUP · Reçu Officiel
-          </span>
-          <h2 id="receipt-title" class="text-xl font-extrabold tracking-tight">
-            Reçu de commande
-          </h2>
-          <p id="receipt-meta" class="text-xs text-emerald-200 mt-0.5"></p>
+      <!-- Bandeau supérieur avec logo SARFY GROUP FARM -->
+      <div class="bg-gradient-to-r from-emerald-950 to-emerald-900 text-white px-5 sm:px-7 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b-4 border-amber-500">
+        <div class="flex items-center gap-4">
+          <!-- Logo officiel SARFY GROUP FARM -->
+          <div class="w-18 h-16 sm:w-20 sm:h-16 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0 border-2 border-amber-400">
+            <svg class="w-full h-full" viewBox="0 0 140 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="sarfyGoldReceipt" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f3d08a" />
+                  <stop offset="50%" stop-color="#c98e3b" />
+                  <stop offset="100%" stop-color="#8c5a19" />
+                </linearGradient>
+                <linearGradient id="sarfyGreenReceipt" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#22573c" />
+                  <stop offset="100%" stop-color="#113322" />
+                </linearGradient>
+                <radialGradient id="sarfyEggReceipt" cx="38%" cy="32%" r="65%">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="55%" stop-color="#f7ebd2" />
+                  <stop offset="100%" stop-color="#dfc18d" />
+                </radialGradient>
+              </defs>
+              <path d="M24 22C16 33 17 48 25 57C20 47 21 35 27 27Z" fill="url(#sarfyGreenReceipt)" />
+              <path d="M18 32C12 43 15 57 24 65C18 55 18 43 22 35Z" fill="url(#sarfyGreenReceipt)" />
+              <path d="M15 44C12 55 17 67 27 73C20 65 18 54 20 46Z" fill="url(#sarfyGreenReceipt)" />
+              <path d="M56 14C54 8 60 5 64 9C66 4 73 5 73 10C77 8 81 12 78 17C73 14 63 14 56 14Z" fill="url(#sarfyGoldReceipt)" />
+              <path d="M51 39C53 26 59 17 69 17C76 17 81 21 82 26L88 29L81 32C80 39 83 48 81 58L76 51L72 59L68 50L63 57L60 48L54 53L55 43Z" fill="#ffffff" stroke="url(#sarfyGreenReceipt)" stroke-width="2.6" stroke-linejoin="round" />
+              <circle cx="74" cy="24.5" r="2" fill="#153c28" />
+              <path d="M77 31C79 31 81 34 79 37C77 39 74 37 75 34Z" fill="url(#sarfyGoldReceipt)" />
+              <path d="M55 24C40 22 29 30 30 42C31 53 45 57 56 62C66 67 68 77 56 82C44 86 31 82 25 75L23 86C32 91 49 92 61 86C74 79 75 63 61 55C48 48 38 45 38 37C38 30 46 27 54 28Z" fill="url(#sarfyGreenReceipt)" stroke="url(#sarfyGoldReceipt)" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M119 31C110 22 93 21 82 31C72 41 71 67 82 79C93 91 112 90 122 80V57H102V64H113V75C106 81 94 81 88 73C81 63 81 44 89 36C96 29 108 30 115 37Z" fill="url(#sarfyGreenReceipt)" stroke="url(#sarfyGoldReceipt)" stroke-width="2.2" stroke-linejoin="round" />
+              <ellipse cx="99" cy="54" rx="11" ry="15" fill="url(#sarfyEggReceipt)" stroke="url(#sarfyGoldReceipt)" stroke-width="2.2" />
+              <ellipse cx="95" cy="48" rx="2.5" ry="5" transform="rotate(-15 95 48)" fill="#ffffff" opacity="0.85" />
+            </svg>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-lg sm:text-xl font-black tracking-tight text-amber-300">
+                SARFY GROUP FARM
+              </span>
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-400/15 text-amber-200 border border-amber-300/30">
+                Aviculture &amp; Produits Frais
+              </span>
+            </div>
+            <h2 id="receipt-title" class="text-base sm:text-lg font-extrabold text-white mt-0.5">
+              FACTURE / REÇU OFFICIEL
+            </h2>
+            <p id="receipt-meta" class="text-xs text-emerald-200 mt-0.5"></p>
+          </div>
         </div>
 
         <button
           id="new-order-btn"
           type="button"
-          class="no-print self-start sm:self-center px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-amber-200 text-xs font-bold border border-amber-300/25 transition cursor-pointer"
+          class="no-print self-start sm:self-center px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-amber-200 text-xs font-bold border border-amber-300/25 transition cursor-pointer shrink-0"
         >
           Nouvelle commande
         </button>
       </div>
 
-      <!-- Corps du reçu -->
+      <!-- Corps de la facture -->
       <div class="p-5 sm:p-7 space-y-5">
-        <!-- Informations client et paiement -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 rounded-xl bg-[#fbf8f1] border border-amber-200/80 p-4 text-sm">
-          <div>
-            <span class="block text-xs font-semibold text-stone-500">Contact WhatsApp</span>
-            <span id="receipt-whatsapp" class="font-bold text-stone-900"></span>
+        <!-- Informations complètes du client et paiement -->
+        <div class="rounded-xl bg-[#fbf8f1] border border-amber-200/80 p-4 space-y-3 text-sm">
+          <div class="flex items-center justify-between border-b border-amber-200/70 pb-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-950">
+              Facturé à :
+            </span>
+            <span id="receipt-payment" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900"></span>
           </div>
-          <div>
-            <span class="block text-xs font-semibold text-stone-500">Mode de paiement</span>
-            <span id="receipt-payment" class="inline-flex items-center px-2.5 py-0.5 mt-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900"></span>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <span class="block text-xs font-semibold text-stone-500">Nom complet</span>
+              <span id="receipt-name" class="font-bold text-stone-900"></span>
+            </div>
+            <div>
+              <span class="block text-xs font-semibold text-stone-500">Contact WhatsApp</span>
+              <span id="receipt-whatsapp" class="font-bold text-stone-900"></span>
+            </div>
+            <div class="sm:col-span-2">
+              <span class="block text-xs font-semibold text-stone-500">Adresse de livraison</span>
+              <span id="receipt-address" class="font-bold text-stone-900"></span>
+            </div>
           </div>
         </div>
 
@@ -370,7 +473,7 @@
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
             </svg>
-            <span>Télécharger le reçu PDF</span>
+            <span>Télécharger la facture PDF</span>
           </button>
 
           <a
@@ -380,7 +483,7 @@
             rel="noopener noreferrer"
             class="py-3 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold text-center shadow-sm flex items-center justify-center gap-2 transition"
           >
-            <span>Envoyer sur WhatsApp SAFRI</span>
+            <span>Envoyer sur WhatsApp SARFY</span>
           </a>
 
           <button
@@ -397,203 +500,221 @@
   </main>
 
   <script>
-    /**
-     * Numéro WhatsApp officiel de SAFRI GROUP (au format international sans '+' ni espaces, ex: '2250707104991').
-     * Remplacez la valeur ci-dessous par votre vrai numéro WhatsApp professionnel pour recevoir directement les commandes.
-     */
-    const SAFRI_WHATSAPP_NUMBER = '2250707104991';
+    // Numéro WhatsApp professionnel SARFY GROUP FARM (format international sans +, ex: 2250701020304)
+    const SARFY_WHATSAPP_NUMBER = '2250700000000';
 
-    /**
-     * Catalogue des produits SAFRI GROUP avec prix unitaires en FCFA
-     * et illustrations SVG dédiées.
-     */
+    // Catalogue des articles SARFY GROUP FARM
     const ARTICLES = [
       {
-        id: 'oeufs-gros-30',
+        id: 'oeufs-gros',
         name: 'Alvéole de 30 gros œufs',
-        badge: 'Gros calibre',
-        badgeClass: 'bg-amber-100 text-amber-900 border-amber-300/70',
+        badge: 'Calibre XL • Frais du jour',
+        description: 'Plateau complet de 30 gros œufs de ferme sélectionnés.',
         price: 2500,
+        iconBg: 'bg-amber-100 text-amber-800 border-amber-200',
         svg: `
-          <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <rect x="6" y="25" width="36" height="13" rx="5" fill="#d97706" fill-opacity="0.18" stroke="#b45309" stroke-width="2.2"/>
-            <ellipse cx="15.5" cy="20.5" rx="6" ry="8.5" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>
-            <ellipse cx="26" cy="19.5" rx="6" ry="8.5" fill="#fde68a" stroke="#d97706" stroke-width="2.2"/>
-            <ellipse cx="34.5" cy="21" rx="5" ry="7" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <svg class="w-8 h-8" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <ellipse cx="14" cy="19" rx="6.5" ry="8.5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+            <ellipse cx="23" cy="18" rx="6.5" ry="8.5" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
           </svg>
         `
       },
       {
-        id: 'oeufs-petits-30',
+        id: 'oeufs-petits',
         name: 'Alvéole de 30 petits œufs',
-        badge: 'Petit calibre',
-        badgeClass: 'bg-emerald-100 text-emerald-900 border-emerald-300/70',
+        badge: 'Calibre Moyen • Économique',
+        description: 'Plateau complet de 30 petits œufs frais de ferme.',
         price: 2100,
+        iconBg: 'bg-yellow-100 text-yellow-800 border-yellow-200',
         svg: `
-          <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <rect x="8" y="26" width="32" height="12" rx="4.5" fill="#d97706" fill-opacity="0.18" stroke="#b45309" stroke-width="2.2"/>
-            <ellipse cx="17" cy="22.5" rx="4.5" ry="6" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>
-            <ellipse cx="25" cy="22" rx="4.5" ry="6" fill="#fde68a" stroke="#d97706" stroke-width="2.2"/>
-            <ellipse cx="32.5" cy="23" rx="4" ry="5.2" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <svg class="w-8 h-8" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <ellipse cx="13" cy="20" rx="5.2" ry="7" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+            <ellipse cx="23" cy="20" rx="5.2" ry="7" fill="#fef08a" stroke="#a16207" stroke-width="2"/>
           </svg>
         `
       },
       {
         id: 'poulet-chair',
         name: 'Poulet de chair entier',
-        badge: 'Tendre',
-        badgeClass: 'bg-emerald-100 text-emerald-900 border-emerald-300/70',
+        badge: 'Tendre • 1,6 à 1,8 kg',
+        description: 'Poulet élevé avec soin, prêt à cuisiner ou livré vif selon demande.',
         price: 3500,
+        iconBg: 'bg-emerald-100 text-emerald-900 border-emerald-200',
         svg: `
-          <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <path d="M13 30C13 21.5 20 15 29 15C34.5 15 38 18.5 38 23.5C38 31.5 31.5 36 22.5 36H16C14.3 36 13 34.7 13 33V30Z" fill="#fef3c7" stroke="#065f46" stroke-width="2.2" stroke-linejoin="round"/>
-            <circle cx="33" cy="20" r="1.5" fill="#065f46"/>
-            <path d="M38 22L42 23.5L38 25" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M21 36V40M27 36V40" stroke="#065f46" stroke-width="2.2" stroke-linecap="round"/>
+          <svg class="w-8 h-8" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M10 21C10 15.5 14.5 12 20 12C24 12 27 14.5 27 18.5C27 22.5 23.5 25 18.5 25H13L10 21Z" fill="#d1fae5" stroke="#065f46" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="22.5" cy="16.5" r="1.3" fill="#065f46"/>
+            <path d="M27 17.5L30.5 18.5L27 20" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         `
       },
       {
-        id: 'poulet-fermier',
-        name: 'Poulet fermier bicyclette',
-        badge: 'Élevage plein air',
-        badgeClass: 'bg-amber-100 text-amber-900 border-amber-300/70',
+        id: 'poulet-bicyclette',
+        name: 'Poulet fermier (Bicyclette)',
+        badge: 'Saveur authentique',
+        description: 'Poulet élevé en plein air à la chair ferme et savoureuse.',
         price: 4500,
+        iconBg: 'bg-orange-100 text-orange-900 border-orange-200',
         svg: `
-          <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <path d="M28 14C28 11.5 30.5 10 32.5 11.5C34 10 36.5 11 36 13.5" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M12 31C12 22.5 19.5 16 29 16C34 16 37.5 19.5 37.5 24C37.5 31.5 31 36 22 36H15.5C13.6 36 12 34.4 12 32.5V31Z" fill="#fde68a" fill-opacity="0.65" stroke="#065f46" stroke-width="2.2" stroke-linejoin="round"/>
-            <circle cx="32.5" cy="20.5" r="1.5" fill="#065f46"/>
-            <path d="M37.5 22.5L42 24L37.5 25.5" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M21 36V40.5M27 36V40.5" stroke="#065f46" stroke-width="2.2" stroke-linecap="round"/>
+          <svg class="w-8 h-8" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M9 21C9 15 14 11.5 19.5 11.5C24 11.5 27 14 27 18.5C27 23 23 25.5 18 25.5H12.5L9 21Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M17 11.5C17 9.5 19 8.5 20.5 9.5C21.5 8.5 23.5 9.5 23 11.5" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="22.5" cy="16.5" r="1.3" fill="#9a3412"/>
           </svg>
         `
       }
     ];
 
-    // État des quantités et du reçu courant
-    const quantities = Object.fromEntries(ARTICLES.map((item) => [item.id, 0]));
+    const quantities = {};
+    ARTICLES.forEach((item) => {
+      quantities[item.id] = 0;
+    });
+
     let currentReceiptData = null;
 
-    /**
-     * Formate un montant en FCFA avec espaces classiques (compatible affichage HTML et PDF).
-     */
     function formatFCFA(amount) {
-      const safe = Math.max(0, Math.round(Number(amount) || 0));
-      const formatted = safe.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-      return `${formatted} FCFA`;
+      const clean = Math.round(Number(amount || 0))
+        .toString()
+        .replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+      return `${clean} FCFA`;
+    }
+
+    function formatWhatsAppDigits(raw) {
+      return String(raw || '').replace(/\D/g, '');
+    }
+
+    function escapeHtml(text) {
+      return String(text || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showError(message) {
+      const box = document.getElementById('error-box');
+      const text = document.getElementById('error-text');
+      if (box && text) {
+        text.textContent = message;
+        box.classList.remove('hidden');
+        box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    function hideError() {
+      const box = document.getElementById('error-box');
+      if (box) {
+        box.classList.add('hidden');
+      }
+    }
+
+    function getSelectedPayment() {
+      const checked = document.querySelector('input[name="payment"]:checked');
+      return checked ? checked.value : 'Wave';
     }
 
     /**
-     * Calcule le nombre total d'articles sélectionnés.
-     */
-    function getTotalCount() {
-      return ARTICLES.reduce((sum, item) => sum + (quantities[item.id] || 0), 0);
-    }
-
-    /**
-     * Calcule le montant total de la commande en FCFA.
-     */
-    function getTotalAmount() {
-      return ARTICLES.reduce((sum, item) => sum + item.price * (quantities[item.id] || 0), 0);
-    }
-
-    /**
-     * Met à jour les compteurs et montants totaux dans l'en-tête et le résumé du panier.
+     * Met à jour le total général et le compteur d'articles dans l'en-tête.
      */
     function updateTotalsUI() {
-      const totalCount = getTotalCount();
-      const totalAmount = getTotalAmount();
-      const formattedTotal = formatFCFA(totalAmount);
+      let total = 0;
+      let totalQty = 0;
 
-      const headerTotalEl = document.getElementById('header-total');
-      if (headerTotalEl) headerTotalEl.textContent = formattedTotal;
+      ARTICLES.forEach((item) => {
+        const qty = quantities[item.id] || 0;
+        total += item.price * qty;
+        totalQty += qty;
+      });
 
-      const headerCountEl = document.getElementById('header-count');
-      if (headerCountEl) {
-        headerCountEl.textContent = `${totalCount} ${totalCount > 1 ? 'articles' : 'article'}`;
-      }
+      const headerTotal = document.getElementById('header-total');
+      const headerCount = document.getElementById('header-count');
 
-      const totalAmountEl = document.getElementById('total-amount');
-      if (totalAmountEl) totalAmountEl.textContent = formattedTotal;
-
-      const summarySubtitleEl = document.getElementById('summary-subtitle');
-      if (summarySubtitleEl) {
-        summarySubtitleEl.textContent = totalCount > 0
-          ? `${totalCount} ${totalCount > 1 ? 'articles sélectionnés' : 'article sélectionné'}`
-          : 'Aucun article sélectionné';
+      if (headerTotal) headerTotal.textContent = formatFCFA(total);
+      if (headerCount) {
+        headerCount.textContent = totalQty > 1 ? `${totalQty} articles` : `${totalQty} article`;
       }
     }
 
     /**
-     * Affiche les cartes d'articles dans le carrousel horizontal et synchronise les totaux.
+     * Affiche la liste défilable des articles dans le carrousel horizontal.
      */
     function renderArticles() {
-      const gridEl = document.getElementById('articles-grid');
-      if (!gridEl) return;
+      const grid = document.getElementById('articles-grid');
+      if (!grid) return;
 
-      gridEl.innerHTML = ARTICLES.map((item) => {
+      grid.innerHTML = ARTICLES.map((item) => {
         const qty = quantities[item.id] || 0;
         const lineTotal = item.price * qty;
-        const isSelected = qty > 0;
 
         return `
-          <article data-card-id="${item.id}" class="snap-start shrink-0 w-[275px] sm:w-[300px] rounded-2xl bg-white border ${isSelected ? 'border-emerald-700 ring-2 ring-emerald-700/15' : 'border-amber-200/90'} p-4 sm:p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4">
-            <div class="flex items-start gap-3.5">
-              <div class="w-14 h-14 rounded-2xl bg-[#fbf8f1] border border-amber-200/80 flex items-center justify-center shrink-0">
-                ${item.svg}
-              </div>
-              <div>
-                <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-full border ${item.badgeClass} mb-1">
-                  ${item.badge}
+          <article class="snap-start shrink-0 w-[265px] sm:w-[285px] rounded-2xl bg-white border border-amber-200/90 p-4 shadow-sm hover:shadow-md hover:border-amber-300 transition flex flex-col justify-between gap-4">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-2">
+                <div class="w-12 h-12 rounded-xl border ${item.iconBg} flex items-center justify-center shrink-0">
+                  ${item.svg}
+                </div>
+                <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200/80">
+                  ${escapeHtml(item.badge)}
                 </span>
-                <h3 class="text-base font-bold text-stone-900 leading-snug">
-                  ${item.name}
+              </div>
+
+              <div>
+                <h3 class="text-base font-extrabold text-emerald-950 leading-snug">
+                  ${escapeHtml(item.name)}
                 </h3>
-                <p class="text-xs font-semibold text-stone-500 mt-1">
-                  Prix : <span class="text-emerald-900 font-bold">${formatFCFA(item.price)}</span>
+                <p class="text-xs text-stone-500 mt-1 leading-relaxed">
+                  ${escapeHtml(item.description)}
                 </p>
+              </div>
+
+              <div class="pt-1">
+                <span class="text-lg font-extrabold text-emerald-800">
+                  ${formatFCFA(item.price)}
+                </span>
+                <span class="text-xs text-stone-500"> / unité</span>
               </div>
             </div>
 
-            <div class="pt-3 border-t border-stone-100 flex items-center justify-between gap-2.5">
-              <div>
-                <span class="block text-[11px] font-medium text-stone-500">Total ligne</span>
-                <span data-line-total="${item.id}" class="text-sm sm:text-base font-extrabold ${isSelected ? 'text-emerald-800' : 'text-stone-700'}">
-                  ${formatFCFA(lineTotal)}
-                </span>
+            <div class="space-y-2.5 pt-2 border-t border-stone-100">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-stone-600">Quantité</span>
+                <div class="inline-flex items-center rounded-xl border border-stone-300 bg-[#fbf8f1] overflow-hidden">
+                  <button
+                    type="button"
+                    data-action="minus"
+                    data-id="${item.id}"
+                    aria-label="Diminuer la quantité de ${escapeHtml(item.name)}"
+                    class="w-9 h-9 flex items-center justify-center text-stone-800 hover:bg-amber-100 active:bg-amber-200 font-bold text-base transition cursor-pointer"
+                  >
+                    −
+                  </button>
+                  <input
+                    type="number"
+                    min="0"
+                    step="1"
+                    inputmode="numeric"
+                    data-qty-input="${item.id}"
+                    value="${qty}"
+                    aria-label="Quantité de ${escapeHtml(item.name)}"
+                    class="w-14 h-9 bg-white text-center text-sm font-extrabold text-emerald-950 border-x border-stone-300 focus:outline-none focus:bg-amber-50"
+                  />
+                  <button
+                    type="button"
+                    data-action="plus"
+                    data-id="${item.id}"
+                    aria-label="Augmenter la quantité de ${escapeHtml(item.name)}"
+                    class="w-9 h-9 flex items-center justify-center text-emerald-900 hover:bg-emerald-100 active:bg-emerald-200 font-bold text-base transition cursor-pointer"
+                  >
+                    +
+                  </button>
+                </div>
               </div>
 
-              <div class="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  data-action="minus"
-                  data-id="${item.id}"
-                  aria-label="Retirer un ${item.name}"
-                  class="w-9 h-9 rounded-xl border border-stone-300 bg-[#fbf8f1] hover:bg-amber-100/70 disabled:opacity-40 text-stone-900 font-extrabold text-base flex items-center justify-center transition cursor-pointer shrink-0"
-                  ${qty === 0 ? 'disabled' : ''}
-                >
-                  −
-                </button>
-                <input
-                  type="number"
-                  inputmode="numeric"
-                  min="0"
-                  step="1"
-                  value="${qty}"
-                  data-qty-input="${item.id}"
-                  aria-label="Quantité pour ${item.name}"
-                  class="w-14 h-9 px-1.5 text-center rounded-xl border border-stone-300 bg-[#fffdf9] text-sm font-extrabold text-stone-950 focus:outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 transition"
-                />
-                <button
-                  type="button"
-                  data-action="plus"
-                  data-id="${item.id}"
-                  aria-label="Ajouter un ${item.name}"
-                  class="w-9 h-9 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-extrabold text-base shadow-sm flex items-center justify-center transition cursor-pointer shrink-0"
-                >
-                  +
-                </button>
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-stone-500 font-medium">Sous-total</span>
+                <span id="line-total-${item.id}" class="font-extrabold text-stone-900">
+                  ${formatFCFA(lineTotal)}
+                </span>
               </div>
             </div>
           </article>
@@ -604,156 +725,97 @@
     }
 
     /**
-     * Met à jour uniquement l'état visuel d'une carte (sous-total, bordure, boutons)
-     * sans recréer l'élément DOM afin de préserver le focus pendant la saisie clavier.
+     * Met à jour l'affichage d'une ligne (sous-total + champ input si demandé) sans recréer le carrousel.
      */
-    function syncCardUI(id) {
-      const item = ARTICLES.find((a) => a.id === id);
-      if (!item) return;
+    function syncArticleLineUI(id, updateInputValue = false) {
+      const article = ARTICLES.find((a) => a.id === id);
+      if (!article) return;
 
       const qty = quantities[id] || 0;
-      const lineTotal = item.price * qty;
-      const isSelected = qty > 0;
-
-      const cardEl = document.querySelector(`article[data-card-id="${id}"]`);
-      if (cardEl) {
-        cardEl.classList.toggle('border-emerald-700', isSelected);
-        cardEl.classList.toggle('ring-2', isSelected);
-        cardEl.classList.toggle('ring-emerald-700/15', isSelected);
-        cardEl.classList.toggle('border-amber-200/90', !isSelected);
-      }
-
-      const lineTotalEl = document.querySelector(`[data-line-total="${id}"]`);
+      const lineTotalEl = document.getElementById(`line-total-${id}`);
       if (lineTotalEl) {
-        lineTotalEl.textContent = formatFCFA(lineTotal);
-        lineTotalEl.classList.toggle('text-emerald-800', isSelected);
-        lineTotalEl.classList.toggle('text-stone-700', !isSelected);
+        lineTotalEl.textContent = formatFCFA(article.price * qty);
       }
 
-      const minusBtn = document.querySelector(`button[data-action="minus"][data-id="${id}"]`);
-      if (minusBtn) {
-        minusBtn.disabled = qty === 0;
-      }
-    }
-
-    /**
-     * Modifie la quantité d'un article (+1 ou -1) et synchronise l'affichage.
-     */
-    function adjustQuantity(id, delta) {
-      if (!(id in quantities)) return;
-      quantities[id] = Math.max(0, (quantities[id] || 0) + delta);
-      const inputEl = document.querySelector(`input[data-qty-input="${id}"]`);
-      if (inputEl) inputEl.value = String(quantities[id]);
-      hideError();
-      syncCardUI(id);
-      updateTotalsUI();
-    }
-
-    /**
-     * Applique directement une quantité saisie à la main dans le champ numérique.
-     */
-    function setQuantityFromInput(id, rawValue, normalizeInput = false) {
-      if (!(id in quantities)) return;
-      const cleaned = String(rawValue || '').replace(/[^\d]/g, '');
-      const parsed = cleaned === '' ? 0 : Math.max(0, Math.floor(Number(cleaned)));
-      quantities[id] = Number.isFinite(parsed) ? parsed : 0;
-
-      if (normalizeInput) {
+      if (updateInputValue) {
         const inputEl = document.querySelector(`input[data-qty-input="${id}"]`);
-        if (inputEl) inputEl.value = String(quantities[id]);
+        if (inputEl && Number(inputEl.value) !== qty) {
+          inputEl.value = String(qty);
+        }
       }
 
-      hideError();
-      syncCardUI(id);
       updateTotalsUI();
     }
 
-    /**
-     * Affiche un message d'erreur clair.
-     */
-    function showError(message) {
-      const box = document.getElementById('error-box');
-      const text = document.getElementById('error-text');
-      if (text) text.textContent = message;
-      if (box) box.classList.remove('hidden');
+    function adjustQuantity(id, delta) {
+      const current = quantities[id] || 0;
+      const next = Math.max(0, current + delta);
+      quantities[id] = next;
+      syncArticleLineUI(id, true);
+      hideError();
+    }
+
+    function setQuantityFromInput(id, rawValue, normalizeInput) {
+      const parsed = parseInt(String(rawValue || '').replace(/[^\d]/g, ''), 10);
+      const safeQty = Number.isNaN(parsed) ? 0 : Math.max(0, parsed);
+      quantities[id] = safeQty;
+      syncArticleLineUI(id, normalizeInput);
+      hideError();
     }
 
     /**
-     * Masque le message d'erreur.
-     */
-    function hideError() {
-      const box = document.getElementById('error-box');
-      if (box) box.classList.add('hidden');
-    }
-
-    /**
-     * Normalise un numéro WhatsApp au format international numérique (ex. 2250700000000).
-     */
-    function formatWhatsAppDigits(raw) {
-      let digits = String(raw || '').replace(/\D+/g, '');
-      if (digits.length === 10 && digits.startsWith('0')) {
-        digits = `225${digits}`;
-      }
-      return digits;
-    }
-
-    /**
-     * Construit le texte du reçu SAFRI GROUP pour le partage WhatsApp.
-     */
-    function buildReceiptText(receipt) {
-      const lines = [
-        'SAFRI GROUP — REÇU DE COMMANDE',
-        `N° Commande : ${receipt.ref}`,
-        `Date : ${receipt.dateLabel}`,
-        `Contact WhatsApp : ${receipt.whatsapp}`,
-        `Mode de paiement : ${receipt.payment}`,
-        '--------------------------------',
-        ...receipt.items.map(
-          (i) => `• ${i.qty} x ${i.name} (${formatFCFA(i.price)}) = ${formatFCFA(i.lineTotal)}`
-        ),
-        '--------------------------------',
-        `TOTAL GÉNÉRAL : ${formatFCFA(receipt.total)}`
-      ];
-      return lines.join('\n');
-    }
-
-    /**
-     * Valide la commande et affiche le reçu officiel SAFRI GROUP.
+     * Valide la commande et affiche la facture officielle SARFY GROUP FARM.
      */
     function handleValidateOrder() {
+      const nameInput = document.getElementById('client-name-input');
+      const whatsappInput = document.getElementById('whatsapp-input');
+      const addressInput = document.getElementById('client-address-input');
+
+      const clientName = (nameInput ? nameInput.value : '').trim();
+      const whatsappRaw = (whatsappInput ? whatsappInput.value : '').trim();
+      const address = (addressInput ? addressInput.value : '').trim();
+      const digits = formatWhatsAppDigits(whatsappRaw);
+
       const selectedItems = ARTICLES
         .filter((item) => (quantities[item.id] || 0) > 0)
         .map((item) => {
           const qty = quantities[item.id];
           return {
+            id: item.id,
             name: item.name,
-            price: item.price,
             qty,
+            price: item.price,
             lineTotal: item.price * qty
           };
         });
 
       if (selectedItems.length === 0) {
-        showError('Veuillez sélectionner au moins un article avant de valider votre commande.');
+        showError('Veuillez sélectionner au moins un article (quantité supérieure à 0).');
         return;
       }
 
-      const whatsappInput = document.getElementById('whatsapp-input');
-      const whatsappRaw = (whatsappInput?.value || '').trim();
-      const whatsappDigits = formatWhatsAppDigits(whatsappRaw);
+      if (!clientName) {
+        showError('Veuillez renseigner votre nom complet.');
+        nameInput?.focus();
+        return;
+      }
 
-      if (whatsappDigits.length < 8) {
-        showError('Veuillez saisir un numéro WhatsApp valide (ex. +225 07 00 00 00 00).');
+      if (digits.length < 8) {
+        showError('Veuillez saisir un numéro WhatsApp valide (au moins 8 chiffres).');
         whatsappInput?.focus();
+        return;
+      }
+
+      if (!address) {
+        showError('Veuillez renseigner votre adresse de livraison.');
+        addressInput?.focus();
         return;
       }
 
       hideError();
 
-      const checkedPayment = document.querySelector('input[name="payment"]:checked');
-      const payment = checkedPayment ? checkedPayment.value : 'Wave';
-      const total = getTotalAmount();
-
+      const total = selectedItems.reduce((sum, item) => sum + item.lineTotal, 0);
+      const payment = getSelectedPayment();
       const now = new Date();
       const ref = `SG-${now.getFullYear().toString().slice(-2)}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}-${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
       const dateLabel = now.toLocaleString('fr-FR', {
@@ -767,50 +829,181 @@
       currentReceiptData = {
         ref,
         dateLabel,
+        clientName,
         whatsapp: whatsappRaw,
+        digits,
+        address,
         payment,
         items: selectedItems,
         total
       };
 
-      document.getElementById('receipt-meta').textContent = `N° ${ref} • ${dateLabel}`;
-      document.getElementById('receipt-whatsapp').textContent = whatsappRaw;
-      document.getElementById('receipt-payment').textContent = payment;
-      document.getElementById('receipt-total').textContent = formatFCFA(total);
-
-      document.getElementById('receipt-items').innerHTML = selectedItems
-        .map(
-          (item) => `
-            <div class="py-2.5 flex items-center justify-between gap-3 text-sm">
-              <div>
-                <span class="font-bold text-stone-900">${item.qty} × ${item.name}</span>
-                <span class="block text-xs text-stone-500">${formatFCFA(item.price)} l'unité</span>
-              </div>
-              <span class="font-extrabold text-stone-900 shrink-0">${formatFCFA(item.lineTotal)}</span>
-            </div>
-          `
-        )
-        .join('');
-
-      const receiptText = buildReceiptText(currentReceiptData);
-      const sellerDigits = formatWhatsAppDigits(SAFRI_WHATSAPP_NUMBER);
-      const shareBtn = document.getElementById('whatsapp-share-btn');
-      if (shareBtn) {
-        shareBtn.href = `https://wa.me/${sellerDigits}?text=${encodeURIComponent(receiptText)}`;
-      }
-
-      const pdfStatusEl = document.getElementById('pdf-status');
-      if (pdfStatusEl) pdfStatusEl.classList.add('hidden');
-
-      const receiptSection = document.getElementById('receipt-section');
-      if (receiptSection) {
-        receiptSection.classList.remove('hidden');
-        receiptSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
+      renderReceipt(currentReceiptData);
     }
 
     /**
-     * Génère et télécharge directement un vrai fichier PDF officiel SAFRI GROUP via jsPDF.
+     * Remplit le reçu affiché à l'écran et prépare le lien WhatsApp SARFY GROUP FARM.
+     */
+    function renderReceipt(data) {
+      const section = document.getElementById('receipt-section');
+      const metaEl = document.getElementById('receipt-meta');
+      const paymentEl = document.getElementById('receipt-payment');
+      const nameEl = document.getElementById('receipt-name');
+      const whatsappEl = document.getElementById('receipt-whatsapp');
+      const addressEl = document.getElementById('receipt-address');
+      const itemsEl = document.getElementById('receipt-items');
+      const totalEl = document.getElementById('receipt-total');
+      const waBtn = document.getElementById('whatsapp-share-btn');
+      const pdfStatusEl = document.getElementById('pdf-status');
+
+      if (!section) return;
+
+      if (metaEl) metaEl.textContent = `Facture N° ${data.ref} • ${data.dateLabel}`;
+      if (paymentEl) paymentEl.textContent = `Paiement : ${data.payment}`;
+      if (nameEl) nameEl.textContent = data.clientName;
+      if (whatsappEl) whatsappEl.textContent = data.whatsapp;
+      if (addressEl) addressEl.textContent = data.address;
+      if (totalEl) totalEl.textContent = formatFCFA(data.total);
+      if (pdfStatusEl) pdfStatusEl.classList.add('hidden');
+
+      if (itemsEl) {
+        itemsEl.innerHTML = data.items.map((item) => `
+          <div class="py-3 flex items-center justify-between gap-3 text-sm">
+            <div>
+              <p class="font-bold text-stone-900">${escapeHtml(item.name)}</p>
+              <p class="text-xs text-stone-500">${item.qty} × ${formatFCFA(item.price)}</p>
+            </div>
+            <span class="font-extrabold text-stone-900 shrink-0">${formatFCFA(item.lineTotal)}</span>
+          </div>
+        `).join('');
+      }
+
+      const lines = [
+        `🧾 *FACTURE SARFY GROUP FARM* (${data.ref})`,
+        `📅 Date : ${data.dateLabel}`,
+        `👤 Client : ${data.clientName}`,
+        `📱 Contact WhatsApp : ${data.whatsapp}`,
+        `📍 Adresse : ${data.address}`,
+        ``,
+        `🛒 *Articles commandés :*`,
+        ...data.items.map((i) => `• ${i.name} — ${i.qty} × ${formatFCFA(i.price)} = *${formatFCFA(i.lineTotal)}*`),
+        ``,
+        `💰 *Total général : ${formatFCFA(data.total)}*`,
+        `💳 *Mode de paiement : ${data.payment}*`
+      ];
+
+      const recipientNumber = formatWhatsAppDigits(SARFY_WHATSAPP_NUMBER);
+      if (waBtn) {
+        waBtn.href = `https://wa.me/${recipientNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+      }
+
+      section.classList.remove('hidden');
+      section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    /**
+     * Génère un PNG haute définition du logo vectoriel SARFY GROUP FARM (SG + poule + œuf)
+     * pour l'insérer fidèlement dans la facture PDF.
+     */
+    function renderSarfyLogoPNG() {
+      const size = 360;
+      const canvas = document.createElement('canvas');
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return null;
+
+      // Fond blanc avec coins arrondis et bordure dorée
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = '#c98e3b';
+      ctx.lineWidth = 8;
+      ctx.beginPath();
+      ctx.roundRect(12, 12, size - 24, size - 24, 38);
+      ctx.fill();
+      ctx.stroke();
+
+      // Mise à l'échelle du logo SVG (viewBox 140x110) au centre
+      ctx.save();
+      ctx.translate(32, 34);
+      ctx.scale(2.12, 2.12);
+
+      const green = '#194730';
+      const gold = '#c98e3b';
+
+      // Plumes de queue à gauche du S
+      ctx.fillStyle = green;
+      [
+        'M24 22C16 33 17 48 25 57C20 47 21 35 27 27Z',
+        'M18 32C12 43 15 57 24 65C18 55 18 43 22 35Z',
+        'M15 44C12 55 17 67 27 73C20 65 18 54 20 46Z'
+      ].forEach((d) => ctx.fill(new Path2D(d)));
+
+      // Crête dorée
+      ctx.fillStyle = gold;
+      ctx.fill(new Path2D('M56 14C54 8 60 5 64 9C66 4 73 5 73 10C77 8 81 12 78 17C73 14 63 14 56 14Z'));
+
+      // Tête et cou de la poule
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = green;
+      ctx.lineWidth = 2.6;
+      ctx.lineJoin = 'round';
+      const chickenPath = new Path2D('M51 39C53 26 59 17 69 17C76 17 81 21 82 26L88 29L81 32C80 39 83 48 81 58L76 51L72 59L68 50L63 57L60 48L54 53L55 43Z');
+      ctx.fill(chickenPath);
+      ctx.stroke(chickenPath);
+
+      // Œil et barbillon
+      ctx.fillStyle = '#153c28';
+      ctx.beginPath();
+      ctx.arc(74, 24.5, 2, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = gold;
+      ctx.fill(new Path2D('M77 31C79 31 81 34 79 37C77 39 74 37 75 34Z'));
+
+      // Lettre S
+      ctx.fillStyle = green;
+      ctx.strokeStyle = gold;
+      ctx.lineWidth = 2.2;
+      const sPath = new Path2D('M55 24C40 22 29 30 30 42C31 53 45 57 56 62C66 67 68 77 56 82C44 86 31 82 25 75L23 86C32 91 49 92 61 86C74 79 75 63 61 55C48 48 38 45 38 37C38 30 46 27 54 28Z');
+      ctx.fill(sPath);
+      ctx.stroke(sPath);
+
+      // Lettre G
+      const gPath = new Path2D('M119 31C110 22 93 21 82 31C72 41 71 67 82 79C93 91 112 90 122 80V57H102V64H113V75C106 81 94 81 88 73C81 63 81 44 89 36C96 29 108 30 115 37Z');
+      ctx.fill(gPath);
+      ctx.stroke(gPath);
+
+      // Œuf au centre du G
+      ctx.fillStyle = '#f5e6c8';
+      ctx.strokeStyle = gold;
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      ctx.ellipse(99, 54, 11, 15, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = 'rgba(255,255,255,0.85)';
+      ctx.beginPath();
+      ctx.ellipse(95, 48, 2.5, 5, -0.26, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.restore();
+
+      // Texte SARFY GROUP FARM en bas du cartouche logo
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#153c28';
+      ctx.font = '800 28px Inter, Arial, sans-serif';
+      ctx.fillText('SARFY GROUP', size / 2, 286);
+
+      ctx.fillStyle = '#8c5a19';
+      ctx.font = '700 22px Inter, Arial, sans-serif';
+      ctx.fillText('FARM', size / 2, 318);
+
+      return canvas.toDataURL('image/png');
+    }
+
+    /**
+     * Génère et télécharge directement la facture PDF officielle avec le logo SARFY GROUP FARM via jsPDF.
      */
     function handleDownloadPDF() {
       const pdfStatusEl = document.getElementById('pdf-status');
@@ -828,40 +1021,77 @@
       const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
       const r = currentReceiptData;
 
-      // En-tête vert ferme officiel SAFRI GROUP
-      doc.setFillColor(6, 78, 59);
-      doc.rect(0, 0, 210, 42, 'F');
+      // En-tête vert ferme officiel SARFY GROUP FARM
+      doc.setFillColor(17, 51, 34);
+      doc.rect(0, 0, 210, 46, 'F');
 
       // Liseré doré sous l'en-tête
-      doc.setFillColor(217, 119, 6);
-      doc.rect(0, 42, 210, 2.5, 'F');
+      doc.setFillColor(201, 142, 59);
+      doc.rect(0, 46, 210, 2.5, 'F');
 
-      doc.setTextColor(252, 211, 77);
+      // Insertion du logo complet haute résolution (SG + poule + œuf + SARFY GROUP FARM)
+      const logoPng = renderSarfyLogoPNG();
+      if (logoPng) {
+        doc.addImage(logoPng, 'PNG', 15, 7, 32, 32);
+      }
+
+      // Titre de l'entreprise à côté du logo
+      doc.setTextColor(243, 208, 138);
       doc.setFont('helvetica', 'bold');
-      doc.setFontSize(22);
-      doc.text('SAFRI GROUP', 16, 19);
+      doc.setFontSize(19.5);
+      doc.text('SARFY GROUP FARM', 53, 19.5);
 
       doc.setTextColor(255, 255, 255);
       doc.setFont('helvetica', 'normal');
-      doc.setFontSize(10.5);
-      doc.text('Aviculture & Produits Frais — Œufs et Poulets', 16, 27);
-      doc.text('REÇU OFFICIEL DE COMMANDE', 16, 34.5);
+      doc.setFontSize(10);
+      doc.text('Aviculture & Produits Frais — Œufs et Poulets', 53, 27);
+      doc.setFont('helvetica', 'bold');
+      doc.text('FACTURE / REÇU OFFICIEL', 53, 35);
 
-      // Bloc métadonnées de la commande
+      // Référence et date alignées à droite dans l'en-tête
+      doc.setTextColor(243, 208, 138);
+      doc.setFontSize(9.5);
+      doc.text(`N° ${r.ref}`, 194, 19.5, { align: 'right' });
+      doc.setTextColor(255, 255, 255);
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(9);
+      doc.text(r.dateLabel, 194, 26.5, { align: 'right' });
+
+      // Bloc coordonnées du client et mode de paiement
       doc.setFillColor(251, 248, 241);
       doc.setDrawColor(214, 211, 209);
-      doc.roundedRect(16, 52, 178, 30, 3, 3, 'FD');
+      doc.setLineWidth(0.3);
+      doc.roundedRect(16, 53, 178, 32, 3, 3, 'FD');
+
+      doc.setTextColor(6, 78, 59);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(9.5);
+      doc.text('INFORMATIONS DU CLIENT', 22, 60.5);
+      doc.text(`Paiement : ${r.payment}`, 188, 60.5, { align: 'right' });
+
+      doc.setDrawColor(231, 229, 228);
+      doc.line(22, 63, 188, 63);
 
       doc.setTextColor(28, 40, 34);
       doc.setFont('helvetica', 'bold');
-      doc.setFontSize(10);
-      doc.text(`N° de commande : ${r.ref}`, 22, 61);
-      doc.text(`Date et heure : ${r.dateLabel}`, 22, 68.5);
-      doc.text(`Contact WhatsApp : ${r.whatsapp}`, 22, 76);
-      doc.text(`Paiement : ${r.payment}`, 120, 61);
+      doc.setFontSize(9.5);
+      doc.text('Nom :', 22, 70);
+      doc.setFont('helvetica', 'normal');
+      doc.text(r.clientName, 45, 70);
+
+      doc.setFont('helvetica', 'bold');
+      doc.text('Contact :', 112, 70);
+      doc.setFont('helvetica', 'normal');
+      doc.text(r.whatsapp, 132, 70);
+
+      doc.setFont('helvetica', 'bold');
+      doc.text('Adresse :', 22, 78);
+      doc.setFont('helvetica', 'normal');
+      const wrappedAddress = doc.splitTextToSize(r.address, 140);
+      doc.text(wrappedAddress[0] || r.address, 45, 78);
 
       // En-tête du tableau des articles
-      let y = 93;
+      let y = 96;
       doc.setFillColor(243, 234, 216);
       doc.rect(16, y - 6, 178, 9, 'F');
 
@@ -908,26 +1138,30 @@
       doc.setTextColor(120, 113, 108);
       doc.setFont('helvetica', 'italic');
       doc.setFontSize(9);
-      doc.text('Merci pour votre confiance — SAFRI GROUP', 105, y + 28, { align: 'center' });
+      doc.text('Merci pour votre confiance — SARFY GROUP FARM', 105, y + 28, { align: 'center' });
 
-      const filename = `Recu_SAFRI_GROUP_${r.ref}.pdf`;
+      const filename = `Facture_SARFY_GROUP_FARM_${r.ref}.pdf`;
       doc.save(filename);
 
       if (pdfStatusEl) {
-        pdfStatusEl.textContent = `Le fichier PDF (${filename}) a été téléchargé avec succès.`;
+        pdfStatusEl.textContent = `La facture PDF (${filename}) a été téléchargée avec succès.`;
         pdfStatusEl.classList.remove('hidden');
       }
     }
 
     /**
-     * Réinitialise la commande et masque le reçu.
+     * Réinitialise la commande et masque la facture.
      */
     function handleResetOrder() {
       ARTICLES.forEach((item) => {
         quantities[item.id] = 0;
       });
+      const nameInput = document.getElementById('client-name-input');
+      if (nameInput) nameInput.value = '';
       const whatsappInput = document.getElementById('whatsapp-input');
       if (whatsappInput) whatsappInput.value = '';
+      const addressInput = document.getElementById('client-address-input');
+      if (addressInput) addressInput.value = '';
       currentReceiptData = null;
       hideError();
       document.getElementById('pdf-status')?.classList.add('hidden');
@@ -984,11 +1218,11 @@
       document.getElementById('validate-btn')?.addEventListener('click', handleValidateOrder);
       document.getElementById('download-pdf-btn')?.addEventListener('click', handleDownloadPDF);
       document.getElementById('whatsapp-share-btn')?.addEventListener('click', (event) => {
-        if (SAFRI_WHATSAPP_NUMBER === '2250700000000') {
+        if (SARFY_WHATSAPP_NUMBER === '2250700000000') {
           event.preventDefault();
           const pdfStatusEl = document.getElementById('pdf-status');
           if (pdfStatusEl) {
-            pdfStatusEl.textContent = "Configurez d'abord votre numéro WhatsApp dans la constante SAFRI_WHATSAPP_NUMBER du code (ex. '22507XXXXXXXX') pour recevoir les commandes directement.";
+            pdfStatusEl.textContent = "Configurez d'abord votre numéro WhatsApp dans la constante SARFY_WHATSAPP_NUMBER du code (ex. '22507XXXXXXXX') pour recevoir les commandes directement.";
             pdfStatusEl.classList.remove('hidden');
           }
         }
